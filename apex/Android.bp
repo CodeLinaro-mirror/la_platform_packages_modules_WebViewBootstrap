@@ -33,7 +33,4 @@ apex {
     key: "com.android.webview.bootstrap.key",
     certificate: ":com.android.webview.bootstrap.certificate",
     defaults: ["v-launched-apex-module"],
-    // temporarily override the value from the V defaults so that
-    // the build still works on `next` for now.
-    min_sdk_version: "34",
 }
